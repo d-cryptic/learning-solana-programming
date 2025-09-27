@@ -7,4 +7,4 @@ export const airdrop = async (address: string, amount: number) => {
   await conn.confirmTransaction(signature);
 }
 
-airdrop("HsXP2FexN89p1hLcx4ot7USypcJ4VZXaoA3TTLVK8Ngv", 200)
+// airdrop("HsXP2FexN89p1hLcx4ot7USypcJ4VZXaoA3TTLVK8Ngv", 200)

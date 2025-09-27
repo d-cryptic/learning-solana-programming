@@ -27,5 +27,20 @@ cat /Users/admin/.config/solana/id.json
 1. Phantom Extension
 2. Backpack Extension
 
+## Connect to localnet
+
+1. start solana-test-validator
+2. connect to localnet either from:
+    1. solana explorer
+    2. phantom  
+
 ---
 
+# Run
+
+1. airdrop
+
+npm run build
+node ./dist/index.js
+
+2. 
